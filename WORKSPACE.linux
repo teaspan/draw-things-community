@@ -116,6 +116,13 @@ load("@bazel_features//:deps.bzl", "bazel_features_deps")
 
 bazel_features_deps()
 
+http_archive(
+    name = "sqlite3",
+    sha256 = "9ad6d16cbc1df7cd55c8b55127c82a9bca5e9f287818de6dc87e04e73599d754",
+    urls = ["https://www.sqlite.org/2025/sqlite-amalgamation-3500300.zip"],
+    build_file = "//:sqlite3-split.BUILD",
+)
+
 git_repository(
     name = "dflat",
     commit = "ebaa395e885fa150432967164b8b92815fdf9717",
@@ -129,9 +136,20 @@ dflat_deps()
 
 git_repository(
     name = "s4nnc",
-    commit = "fb72a7733a1ee49d4136f14905306a65f95adad2",
-    remote = "https://github.com/liuliu/s4nnc.git",
-    shallow_since = "1797564460 -0500",
+    commit = "12c4ec09916ec09919eb5f63c4673ada3ab44d77",
+    remote = "https://github.com/teaspan/s4nnc.git",
+)
+
+git_repository(
+    name = "ccv",
+    commit = "b428aa700badf8880fdcda05a2c17c089dce99a3",
+    remote = "https://github.com/teaspan/ccv.git",
+)
+
+git_repository(
+    name = "build_bazel_rules_cuda",
+    commit = "a35023710e189e95ff5e5a5bdac2324bf43797d7",
+    remote = "https://github.com/teaspan/rules_cuda.git",
 )
 
 load("@s4nnc//:deps.bzl", "s4nnc_deps", "s4nnc_extra_deps")
