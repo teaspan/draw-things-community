@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "c57d338359477e178cf5c0cad65327cb7159d104",
-  "head": "abb797048b6bff7166006845430aea354e5e241b",
+  "prev": "b8b55ce55795bdfedf69546ade96dac91a557eea",
+  "head": "9485df7dc063fddbd5defe4cb3b5b069d74f27ba",
   "applied": [
     "dti-split-tool",
     "scaled-fp8-import",
@@ -16,10 +16,10 @@
     "separate-lora-flag",
     "spec-json-flag",
     "merge-tool",
-    "minimax-h3-import"
+    "minimax-h3-import",
+    "minimax-h3-image-import"
   ],
   "unapplied": [
-    "minimax-h3-image-import",
     "qwen-image-2.1-import",
     "moss-image-import",
     "quantizer-krea2-recipe",
@@ -47,7 +47,7 @@
       "oid": "e2cc9a71058637a3e0df5c02113831c73956ef44"
     },
     "minimax-h3-image-import": {
-      "oid": "fe69bdc4a57e20e32ecd13ae5968962126619305"
+      "oid": "9485df7dc063fddbd5defe4cb3b5b069d74f27ba"
     },
     "minimax-h3-import": {
       "oid": "abb797048b6bff7166006845430aea354e5e241b"
