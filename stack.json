@@ -1,17 +1,17 @@
 {
   "version": 5,
-  "prev": "2860d829622d81be35273241a16cfa24f332add6",
-  "head": "56a887635cb7a183f17610d2b81f30d9b498d8cf",
+  "prev": "e29739be63e2cf4792d5bb35b28723c4e7259562",
+  "head": "78de652458434598fd7cfd87312aaaff984b746e",
   "applied": [
     "dti-split-tool",
     "scaled-fp8-import",
     "mapped-reads",
     "linux-portability",
     "raw-video-output",
-    "ltx23-import"
+    "ltx23-import",
+    "nnc-shared-library"
   ],
   "unapplied": [
-    "nnc-shared-library",
     "no-advertising-flag",
     "quantizer-bf16-passthrough",
     "quantizer-codec-flag",
@@ -56,7 +56,7 @@
       "oid": "0f1649510f0550f572a07716df8722ce388c7406"
     },
     "nnc-shared-library": {
-      "oid": "73ffec52f3e88fcc10515fdf43dc9d24822c975a"
+      "oid": "78de652458434598fd7cfd87312aaaff984b746e"
     },
     "no-advertising-flag": {
       "oid": "44fc364fbbe78e97a12fbd9394c4f98766769c9f"
