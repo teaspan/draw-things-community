@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "0bbbc4fb1a5791c4ac7942677aac01a6d8803cfd",
-  "head": "f895f5f3ebf9282d80f58951393783a9dfbbc8ed",
+  "prev": "2b4e10b3024338133d96db48478986718487b046",
+  "head": "6dba399af6d20fcfdc36dd3a9ef98f1577f12cab",
   "applied": [
     "dti-split-tool",
     "scaled-fp8-import",
@@ -18,8 +18,7 @@
     "merge-tool",
     "minimax-h3-import",
     "minimax-h3-image-import",
-    "qwen-image-2.1-import",
-    "refresh-temp"
+    "qwen-image-2.1-import"
   ],
   "unapplied": [
     "moss-image-import",
@@ -75,13 +74,10 @@
       "oid": "fd236b6b758cfd9aec7457980aee1e61a87864a8"
     },
     "qwen-image-2.1-import": {
-      "oid": "9f150e96cf464247df4f151cc257920fdef6d059"
+      "oid": "6dba399af6d20fcfdc36dd3a9ef98f1577f12cab"
     },
     "raw-video-output": {
       "oid": "3f820dbdea9cd3a8095e16579f5b3289beb0835b"
-    },
-    "refresh-temp": {
-      "oid": "f895f5f3ebf9282d80f58951393783a9dfbbc8ed"
     },
     "scaled-fp8-import": {
       "oid": "08724eb2049f798672f4af85ccf02320a15cbbf0"
