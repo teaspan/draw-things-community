@@ -1,6 +1,6 @@
-Bottom: 4d0e37899884a0aff7691f5e841da3dac80cc027
-Top:    863668badf9beef9028c69138bb0544a07c55d07
+Bottom: 3cd3822cb924d9f9534a3c5de2e622b1672e24fa
+Top:    3cd3822cb924d9f9534a3c5de2e622b1672e24fa
 Author: Teaspan <314463419+teaspan@users.noreply.github.com>
-Date:   2026-11-26 10:25:45 +0000
+Date:   2026-12-26 00:21:06 +0000
 
 Shift Qwen Image 2.1's zero-centred text norm, map Comfy's fused gate_up for LoRAs, and quantize 2.1 models.
