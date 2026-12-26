@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "1e24d6d4bf8ff8c04aba6330060f416ed9598504",
-  "head": "e7b219082f9cc3089701b403cf555d3ac3810eeb",
+  "prev": "c57d338359477e178cf5c0cad65327cb7159d104",
+  "head": "abb797048b6bff7166006845430aea354e5e241b",
   "applied": [
     "dti-split-tool",
     "scaled-fp8-import",
@@ -16,8 +16,7 @@
     "separate-lora-flag",
     "spec-json-flag",
     "merge-tool",
-    "minimax-h3-import",
-    "refresh-temp"
+    "minimax-h3-import"
   ],
   "unapplied": [
     "minimax-h3-image-import",
@@ -51,7 +50,7 @@
       "oid": "fe69bdc4a57e20e32ecd13ae5968962126619305"
     },
     "minimax-h3-import": {
-      "oid": "daf30c823a0be5d6bf4a8f0eeabd59c0328890b0"
+      "oid": "abb797048b6bff7166006845430aea354e5e241b"
     },
     "moss-image-import": {
       "oid": "0f1649510f0550f572a07716df8722ce388c7406"
@@ -79,9 +78,6 @@
     },
     "raw-video-output": {
       "oid": "3f820dbdea9cd3a8095e16579f5b3289beb0835b"
-    },
-    "refresh-temp": {
-      "oid": "e7b219082f9cc3089701b403cf555d3ac3810eeb"
     },
     "scaled-fp8-import": {
       "oid": "08724eb2049f798672f4af85ccf02320a15cbbf0"
