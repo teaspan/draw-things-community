@@ -1,6 +1,6 @@
-Bottom: b79c8f260173d2ce042d7e3e1e5ff10d7d70921f
-Top:    627a064f7b1c26c9ee94cce5076a182ba12e5320
+Bottom: 4bcffdb6b2bb391aaeea4a8e3f86eef9cd8247d8
+Top:    3e489869b6897a5291326b972a8f42f474449429
 Author: Teaspan <314463419+teaspan@users.noreply.github.com>
-Date:   2026-11-26 10:25:45 +0000
+Date:   2026-12-26 00:21:12 +0000
 
 Match the catalog's tensor precision when quantizing Krea 2

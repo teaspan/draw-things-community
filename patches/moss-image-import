@@ -1,6 +1,6 @@
-Bottom: 863668badf9beef9028c69138bb0544a07c55d07
-Top:    b79c8f260173d2ce042d7e3e1e5ff10d7d70921f
+Bottom: 8174051c4b1a7a18cd98ccf0ec95de51be573288
+Top:    4bcffdb6b2bb391aaeea4a8e3f86eef9cd8247d8
 Author: Teaspan <314463419+teaspan@users.noreply.github.com>
-Date:   2026-11-26 10:25:45 +0000
+Date:   2026-12-26 00:21:12 +0000
 
 Write MOSS Image's time_embedder_2 in FP32 and map Comfy's fused proj.qkv for LoRAs.

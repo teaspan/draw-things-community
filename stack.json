@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "2b4e10b3024338133d96db48478986718487b046",
-  "head": "6dba399af6d20fcfdc36dd3a9ef98f1577f12cab",
+  "prev": "5d19fd4e109f537d362cab4005a9457d3c42528c",
+  "head": "8c4fa484389dc0609363e9db56e3cf1a8c15cff9",
   "applied": [
     "dti-split-tool",
     "scaled-fp8-import",
@@ -18,18 +18,17 @@
     "merge-tool",
     "minimax-h3-import",
     "minimax-h3-image-import",
-    "qwen-image-2.1-import"
-  ],
-  "unapplied": [
+    "qwen-image-2.1-import",
     "moss-image-import",
     "quantizer-krea2-recipe",
     "quantizer-product",
     "cli-path-completions"
   ],
+  "unapplied": [],
   "hidden": [],
   "patches": {
     "cli-path-completions": {
-      "oid": "cbf79d44a2407e1c3775f73d4486cee12a0fd89d"
+      "oid": "8c4fa484389dc0609363e9db56e3cf1a8c15cff9"
     },
     "dti-split-tool": {
       "oid": "9ccf2e5307d87dd77831aa0689c4746b82e2999d"
@@ -53,7 +52,7 @@
       "oid": "abb797048b6bff7166006845430aea354e5e241b"
     },
     "moss-image-import": {
-      "oid": "0f1649510f0550f572a07716df8722ce388c7406"
+      "oid": "aa945588483f6f080b2b7dd7a01cf67c705d748b"
     },
     "nnc-shared-library": {
       "oid": "3bf4c3232edfc2756d4c7851d3cc6959360bddc6"
@@ -68,10 +67,10 @@
       "oid": "08fbb182521e429b7be0ce70b3c405c5635f08f6"
     },
     "quantizer-krea2-recipe": {
-      "oid": "6b79464995c602764b0d4203703b3e5045e94417"
+      "oid": "c818fa0fdf0263f461e89cb0ab536bad5d4cc50b"
     },
     "quantizer-product": {
-      "oid": "fd236b6b758cfd9aec7457980aee1e61a87864a8"
+      "oid": "c9cef4bb8ed736a5d31689ea5325fd805d9c7ec8"
     },
     "qwen-image-2.1-import": {
       "oid": "6dba399af6d20fcfdc36dd3a9ef98f1577f12cab"
