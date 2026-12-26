@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "e29739be63e2cf4792d5bb35b28723c4e7259562",
-  "head": "78de652458434598fd7cfd87312aaaff984b746e",
+  "prev": "3a173e52a138d61119d297ea2533b1601c4a8822",
+  "head": "ab52d7c414b4b57be0f94233dbf56f09e04d71de",
   "applied": [
     "dti-split-tool",
     "scaled-fp8-import",
@@ -9,7 +9,8 @@
     "linux-portability",
     "raw-video-output",
     "ltx23-import",
-    "nnc-shared-library"
+    "nnc-shared-library",
+    "refresh-temp"
   ],
   "unapplied": [
     "no-advertising-flag",
@@ -78,6 +79,9 @@
     },
     "raw-video-output": {
       "oid": "3f820dbdea9cd3a8095e16579f5b3289beb0835b"
+    },
+    "refresh-temp": {
+      "oid": "ab52d7c414b4b57be0f94233dbf56f09e04d71de"
     },
     "scaled-fp8-import": {
       "oid": "08724eb2049f798672f4af85ccf02320a15cbbf0"
