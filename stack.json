@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "ec8cf05a665a629c5313d8c47dd1ce1aa4d8413d",
-  "head": "3bf4c3232edfc2756d4c7851d3cc6959360bddc6",
+  "prev": "b065db397907ccd9f9be24aa1644a2b831ccbe0d",
+  "head": "daf30c823a0be5d6bf4a8f0eeabd59c0328890b0",
   "applied": [
     "dti-split-tool",
     "scaled-fp8-import",
@@ -9,16 +9,16 @@
     "linux-portability",
     "raw-video-output",
     "ltx23-import",
-    "nnc-shared-library"
-  ],
-  "unapplied": [
+    "nnc-shared-library",
     "no-advertising-flag",
     "quantizer-bf16-passthrough",
     "quantizer-codec-flag",
     "separate-lora-flag",
     "spec-json-flag",
     "merge-tool",
-    "minimax-h3-import",
+    "minimax-h3-import"
+  ],
+  "unapplied": [
     "minimax-h3-image-import",
     "qwen-image-2.1-import",
     "moss-image-import",
@@ -44,13 +44,13 @@
       "oid": "130b1331d99ccc6d22030ee332507a2a597ea951"
     },
     "merge-tool": {
-      "oid": "6c2b14e5ff11c5f9cc4542e57a95c6a4627ab402"
+      "oid": "e2cc9a71058637a3e0df5c02113831c73956ef44"
     },
     "minimax-h3-image-import": {
       "oid": "fe69bdc4a57e20e32ecd13ae5968962126619305"
     },
     "minimax-h3-import": {
-      "oid": "ca30c1622abc1eb78dcd141e51c6fd088b2b2523"
+      "oid": "daf30c823a0be5d6bf4a8f0eeabd59c0328890b0"
     },
     "moss-image-import": {
       "oid": "0f1649510f0550f572a07716df8722ce388c7406"
@@ -59,13 +59,13 @@
       "oid": "3bf4c3232edfc2756d4c7851d3cc6959360bddc6"
     },
     "no-advertising-flag": {
-      "oid": "44fc364fbbe78e97a12fbd9394c4f98766769c9f"
+      "oid": "2efbcddf9aa4e4598d5d765287c75ebb8ed28f77"
     },
     "quantizer-bf16-passthrough": {
-      "oid": "3fc5b1cdd0bed4b854d866c9c20c50ab72b57629"
+      "oid": "c2203c676a0ebdc3f08d723bd78be1f8b7346c36"
     },
     "quantizer-codec-flag": {
-      "oid": "d0c8daaaabdf2cd13e33afdadb17ca481029a4b3"
+      "oid": "08fbb182521e429b7be0ce70b3c405c5635f08f6"
     },
     "quantizer-krea2-recipe": {
       "oid": "6b79464995c602764b0d4203703b3e5045e94417"
@@ -83,10 +83,10 @@
       "oid": "08724eb2049f798672f4af85ccf02320a15cbbf0"
     },
     "separate-lora-flag": {
-      "oid": "1f306387d21c0447c0c1439c651734d41be27714"
+      "oid": "f0d5f82a57fa38894b759c3aef9844517d367cdf"
     },
     "spec-json-flag": {
-      "oid": "a6baf0be62b1abda809aa61f26fc8a65b57738c0"
+      "oid": "e488b42a6fd1a58f7aaefa6f1a7d5a6722809e90"
     }
   }
 }

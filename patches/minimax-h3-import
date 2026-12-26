@@ -1,6 +1,6 @@
-Bottom: 871d83481ef92dd77f2dac10def655b3f68130bc
-Top:    d50c911a12b6ab8b1af0fd724f71a2933b593064
+Bottom: 278a139d831804147b2a677e7ad0266b76ab0274
+Top:    278a139d831804147b2a677e7ad0266b76ab0274
 Author: Teaspan <314463419+teaspan@users.noreply.github.com>
-Date:   2026-11-26 10:25:38 +0000
+Date:   2026-12-26 00:20:58 +0000
 
 Quantize MiniMax H3 models with the catalog's recipe.
